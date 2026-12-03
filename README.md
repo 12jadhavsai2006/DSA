@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/12jadhavsai2006/DSA/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/12jadhavsai2006/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/12jadhavsai2006/DSA/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/12jadhavsai2006/DSA/tree/master/0042-trapping-rain-water) |
 | [0066-plus-one](https://github.com/12jadhavsai2006/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/12jadhavsai2006/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/12jadhavsai2006/DSA/tree/master/0088-merge-sorted-array) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/12jadhavsai2006/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/12jadhavsai2006/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/12jadhavsai2006/DSA/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/12jadhavsai2006/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/12jadhavsai2006/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/12jadhavsai2006/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/12jadhavsai2006/DSA/tree/master/0125-valid-palindrome) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/12jadhavsai2006/DSA/tree/master/0042-trapping-rain-water) |
 | [0392-is-subsequence](https://github.com/12jadhavsai2006/DSA/tree/master/0392-is-subsequence) |
 ## Divide and Conquer
 |  |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/12jadhavsai2006/DSA/tree/master/0042-trapping-rain-water) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/12jadhavsai2006/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Sliding Window
 |  |
@@ -199,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/12jadhavsai2006/DSA/tree/master/0209-minimum-size-subarray-sum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/12jadhavsai2006/DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
