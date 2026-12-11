@@ -2,8 +2,6 @@ class Solution {
 public:
     int removeElement(vector<int>& nums, int val) {
         
-        
-
         int n = nums.size();
 
         if(n == 0)
