@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/12jadhavsai2006/DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/12jadhavsai2006/DSA/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/12jadhavsai2006/DSA/tree/master/0567-permutation-in-string) |
+| [0680-valid-palindrome-ii](https://github.com/12jadhavsai2006/DSA/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/12jadhavsai2006/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/12jadhavsai2006/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/12jadhavsai2006/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/12jadhavsai2006/DSA/tree/master/0011-container-with-most-water) |
+| [0680-valid-palindrome-ii](https://github.com/12jadhavsai2006/DSA/tree/master/0680-valid-palindrome-ii) |
 | [2029-stone-game-ix](https://github.com/12jadhavsai2006/DSA/tree/master/2029-stone-game-ix) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/12jadhavsai2006/DSA/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2706-buy-two-chocolates](https://github.com/12jadhavsai2006/DSA/tree/master/2706-buy-two-chocolates) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/12jadhavsai2006/DSA/tree/master/0392-is-subsequence) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/12jadhavsai2006/DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/12jadhavsai2006/DSA/tree/master/0567-permutation-in-string) |
+| [0680-valid-palindrome-ii](https://github.com/12jadhavsai2006/DSA/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/12jadhavsai2006/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/12jadhavsai2006/DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/12jadhavsai2006/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
